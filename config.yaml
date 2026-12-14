@@ -1,0 +1,4 @@
+application:
+  name: devops-microservice
+  environment: development
+  port: 8080
