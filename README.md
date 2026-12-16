@@ -20,3 +20,12 @@ Github Actions and ArgoCD
 - Automate application deployment.
 - Implement continuous integration and delivery.
 - Improve deployment reliability. 
+
+## Development Workflow
+
+1. Create a feature branch from main
+2. Implement and test changes locally
+3. Commit changes with descriptive messages
+4. Push the feature branch to GitHub
+5. Submit a pull request for review 
+6. Merge approved changes into main
