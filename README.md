@@ -15,4 +15,8 @@ Github Actions and ArgoCD
 - Kubernetes - Container orchestration
 - ArgoCD - Continuous delivery and GitOps
 
+## Project Objectives
 
+- Automate application deployment.
+- Implement continuous integration and delivery.
+- Improve deployment reliability. 
